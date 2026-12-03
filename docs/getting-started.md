@@ -65,9 +65,9 @@ npm run dev
 
 ## Next Steps
 
-- Read the [Architecture Guide](architecture.md)
-- Explore individual [Agent Documentation](agents/)
-- Check the [API Documentation](api/)
+- Read the [Repository Structure](../README.md#repository-structure)
+- Explore individual [Agent Documentation](../agents/)
+- Check the [API Documentation](../api/)
 - Learn how to [Contribute](../CONTRIBUTING.md)
 
 ---
